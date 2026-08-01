@@ -1,0 +1,77 @@
+:root {
+  /* ===== Color tokens ===== */
+  --color-bg: #0a0a0a;
+  --color-bg-elevated: #101012;
+  --color-accent: #00e5ff;
+  --color-accent-soft: rgba(0, 229, 255, 0.15);
+  --color-accent-glow: rgba(0, 229, 255, 0.35);
+  --color-text-primary: #f5f5f5;
+  --color-text-secondary: #a0a0a0;
+  --color-text-tertiary: #6b6b6f;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-danger: #ff5d6c;
+  --color-success: #35e39a;
+
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-bg-strong: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: blur(12px);
+
+  /* ===== Light mode overrides (toggled via [data-theme="light"]) ===== */
+  --color-bg-light: #f4f6f8;
+  --color-bg-elevated-light: #ffffff;
+  --color-text-primary-light: #14161a;
+  --color-text-secondary-light: #52565e;
+  --color-text-tertiary-light: #83878f;
+  --color-border-light: rgba(10, 10, 10, 0.08);
+  --glass-bg-light: rgba(10, 10, 10, 0.03);
+  --glass-bg-strong-light: rgba(10, 10, 10, 0.05);
+  --glass-border-light: rgba(10, 10, 10, 0.08);
+
+  /* ===== Typography ===== */
+  --font-display: 'Poppins', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  /* ===== Spacing scale ===== */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 7rem;
+
+  /* ===== Layout ===== */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --max-width: 1200px;
+  --nav-height: 76px;
+
+  /* ===== Motion ===== */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 0.2s;
+  --duration-base: 0.4s;
+  --duration-slow: 0.7s;
+
+  /* ===== Shadows / glow ===== */
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.35);
+  --shadow-glow: 0 0 24px var(--color-accent-glow);
+}
+
+[data-theme='light'] {
+  --color-bg: var(--color-bg-light);
+  --color-bg-elevated: var(--color-bg-elevated-light);
+  --color-text-primary: var(--color-text-primary-light);
+  --color-text-secondary: var(--color-text-secondary-light);
+  --color-text-tertiary: var(--color-text-tertiary-light);
+  --color-border: var(--color-border-light);
+  --glass-bg: var(--glass-bg-light);
+  --glass-bg-strong: var(--glass-bg-strong-light);
+  --glass-border: var(--glass-border-light);
+  --shadow-card: 0 8px 30px rgba(20, 22, 26, 0.08);
+}

@@ -1,0 +1,108 @@
+.certificates__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+.certificate-card {
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out);
+}
+
+.certificate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card);
+}
+
+.certificate-card__image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.certificate-card__body {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.certificate-card__title {
+  font-size: 1rem;
+  margin-bottom: var(--space-2xs);
+}
+
+.certificate-card__issuer {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: var(--space-2xs);
+}
+
+.certificate-card__date {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-accent);
+}
+
+.certificate-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1300;
+  background: rgba(0, 0, 0, 0.78);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+}
+
+.certificate-lightbox__panel {
+  position: relative;
+  max-width: 560px;
+  width: 100%;
+  background: var(--color-bg-elevated);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.certificate-lightbox__panel img {
+  width: 100%;
+  display: block;
+}
+
+.certificate-lightbox__caption {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.certificate-lightbox__caption p {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+}
+
+.certificate-lightbox__close {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 10, 10, 0.6);
+  color: #fff;
+  z-index: 1;
+}
+
+@media (max-width: 1024px) {
+  .certificates__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .certificates__grid {
+    grid-template-columns: 1fr;
+  }
+}
